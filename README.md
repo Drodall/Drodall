@@ -1,5 +1,19 @@
 # 💫 About Me:
 🔭 Actualmente estoy trabajando en: Finalización de mi TFM en Ciberseguridad y el desarrollo de sistemas escalables con Java y TypeScript.<br><br>👯 Busco colaborar en: Proyectos de automatización DevSecOps, herramientas de auditoría de sistemas y seguridad en el ciclo de desarrollo (SDLC).<br><br>🤝 Busco ayuda con: Arquitecturas de seguridad en la nube (AWS/Azure) y técnicas avanzadas de hardening de infraestructura.<br><br>🌱 Actualmente estoy aprendiendo: Integración continua segura (DevSecOps) y metodologías avanzadas de análisis de vulnerabilidades.<br><br>💬 Pregúntame sobre: Desarrollo en Java, Ciberseguridad, gestión de bases de datos y procesos de auditoría técnica.<br><br>⚡ Dato curioso: Mantengo mi propio laboratorio especializado en análisis de malware sobre entornos virtualizados.
+🔭 Currently working on: Finalizing my Master's Thesis (TFM) in Cybersecurity and developing scalable systems using Java and TypeScript.
+
+👯 Looking to collaborate on: DevSecOps automation projects, systems auditing tools, and Secure Software Development Life Cycle (S-SDLC) implementations.
+
+🤝 Looking for help with: Cloud security architectures (AWS/Azure) and advanced infrastructure hardening techniques.
+
+🌱 Currently learning: Secure Continuous Integration (DevSecOps) and advanced vulnerability analysis methodologies.
+
+💬 Ask me about: Java development, Cybersecurity, Database management, and technical auditing processes.
+
+⚡ Fun fact: I maintain my own specialized laboratory for malware analysis using virtualized environments (FLARE-VM).
+
+
+
 
 
 ## 🌐 Socials:
